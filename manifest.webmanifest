@@ -1,0 +1,17 @@
+{
+  "name": "Mochi Geografía",
+  "short_name": "Mochi Geografía",
+  "description": "Juegos de geografía con Mochi",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#DDF3F1",
+  "theme_color": "#DDF3F1",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
